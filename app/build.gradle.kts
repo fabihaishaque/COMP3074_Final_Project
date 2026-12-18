@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.whatsfordinner"
+    namespace = "ca.gbc.comp3074.Ishaque_Fabiha.WhatsForDinner"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.whatsfordinner"
+        applicationId = "ca.gbc.comp3074.Ishaque_Fabiha.WhatsForDinner"
         minSdk = 26
         targetSdk = 37
         versionCode = 1

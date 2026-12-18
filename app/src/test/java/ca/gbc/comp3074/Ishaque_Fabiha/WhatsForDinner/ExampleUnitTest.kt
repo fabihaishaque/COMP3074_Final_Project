@@ -1,4 +1,4 @@
-package com.example.whatsfordinner
+package ca.gbc.comp3074.Ishaque_Fabiha.WhatsForDinner
 
 import org.junit.Test
 

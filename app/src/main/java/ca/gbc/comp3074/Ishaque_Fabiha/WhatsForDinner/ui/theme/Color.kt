@@ -1,4 +1,4 @@
-package com.example.whatsfordinner.ui.theme
+package ca.gbc.comp3074.Ishaque_Fabiha.WhatsForDinner.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
